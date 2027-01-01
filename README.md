@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Allocate KV Cache Blocks](https://www.tensortonic.com/projects/llm-serving-scheduler/serve-block-allocator?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Attend with a KV Cache](https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Size the KV Cache](https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-capacity?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Measure TTFT, TPOT and Throughput](https://www.tensortonic.com/projects/llm-serving-scheduler/serve-latency-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
